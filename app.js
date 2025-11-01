@@ -221,8 +221,8 @@ const adventurer = {
 };
 
 // Your code here:
-let dog = adventurer.dog?.name;
-console.log(dog);
+let cat = adventurer.cat?.name;
+console.log(cat);
 
 console.log(divider);
 
